@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <!-- Website could fit any screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebSocket Client</title>
+</head>
+
+<body>
+  <h1>GopherGIS WebSocket Client</h1>
+  <!-- Server Address -->
+  <label for="serverAddress">Server Address:</label>
+  <input id="serverAddress" type="text" value="ws://localhost:8080">
+
+  <!-- Connection buttons -->
+  <button id="connectButton">Connect</button>
+  <button id="disconnectButton">Disconnect</button>
+
+  <!-- Display connection status -->
+  <p id="status">Disconnected</p>
+
+  <!-- Message input -->
+  <input id="message" type="text" placeholder="Enter a message">
+  <button id="sendButton">Send Message</button>
+
+  <!-- GPS simulation section -->
+  <h2>GPS Simulation</h2>
+  <button id="startGPSButton">Start GPS Simulation</button>
+  <button id="stopGPSButton">Stop GPS Simulation</button>
+  <!-- Display GPS status -->
+  <p id="gpsStatus">GPS simulation stopped</p>
+
+  <!-- Actual GPS reading section -->
+  <h2>Actual GPS Tracking</h2>
+  <button onclick="startActualGPS()">Start Actual GPS</button>
+  <button onclick="stopActualGPS()">Stop Actual GPS</button>
+  <p id="actualGPSStatus">GPS is not running</p>
+
+  <!-- Accelerometer Tracking -->
+  <h2>Accelerometer Tracking</h2>
+  <button onclick="startAccelerometer()">Start Accelerometer</button>
+  <button onclick="stopAccelerometer()">Stop Accelerometer</button>
+  <p id="acclerometerStatus">Accelerometer is not running</p>
+
+  <!-- Gyroscope Tracking -->
+  <h2>Gyroscope Tracking</h2>
+  <button onclick="startGyroscope()">Start Gyroscope</button>
+  <button onclick="stopGyroscope()">Stop Gyroscope</button>
+  <p id="gyroscopeStatus">Gyroscope is not running</p>
+
+  <!-- Load the client JavaScript file -->
+  <script src="client.js"></script>
+
+</body>
+</html>
