@@ -3,6 +3,14 @@ let ws = null;
 
 // Get HTML elements using their IDs
 const serverAddress = document.getElementById("serverAddress");
+// get the server address from the website URL
+const urlParams = new URLSearchParams(window.location.search);
+const tunnelAddress = urlParams.get("server");
+// Automatically fill in the server address if provided
+if (tunnelAddress) {
+  serverAddress.value = tunnelAddress;
+}
+
 const connectButton = document.getElementById("connectButton");
 const connectionStatus = document.getElementById("status");
 const disconnectButton = document.getElementById("disconnectButton");
